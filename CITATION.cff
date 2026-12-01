@@ -3,10 +3,11 @@ message: "If you use this code or data, please cite the archive and the accompan
 title: "fracdirac: code and data for 'Memory-induced geometric coupling in the fractional dynamics of laser-driven massive Dirac fermions'"
 abstract: "Solver library (Caputo time stepping with L1 and second-order BDF2 convolution quadrature), verification suite, analysis and figure scripts, and the generated data and figures for the article 'Memory-induced geometric coupling in the fractional dynamics of laser-driven massive Dirac fermions'."
 type: software
-version: 1.0.0
-doi: 10.5281/zenodo.23111003
+version: 1.1.0
+# Concept DOI (resolves to the latest version). Replace by the version DOI of 1.1.0 once Zenodo has assigned it.
+doi: 10.5281/zenodo.23111002
 repository-code: "https://github.com/NewArtY/fracdirac"
-date-released: 2026-10-02
+# Add date-released when version 1.1.0 is actually published.
 license: MIT
 authors:
   - family-names: Akintsov

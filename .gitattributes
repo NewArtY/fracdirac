@@ -19,3 +19,5 @@ LICENSE text eol=lf
 # statistics. They stay in the release archive (no export-ignore is used anywhere).
 data/**   linguist-generated=true
 output/** linguist-generated=true
+revision/results/** linguist-generated=true
+revision/figures/** linguist-generated=true

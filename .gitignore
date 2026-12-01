@@ -35,3 +35,15 @@ desktop.ini
 !output/*.pdf
 !output/*.png
 !output/*.log
+
+# Revision data and figures are also part of the reproducible release.
+!revision/
+!revision/results/
+!revision/results/*.csv
+!revision/results/*.json
+!revision/results/*.md
+!revision/figures/
+!revision/figures/*.pdf
+!revision/figures/*.png
+# Local execution diagnostics (numerical results remain tracked).
+revision/logs/

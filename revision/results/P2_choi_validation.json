@@ -1,0 +1,39 @@
+{
+  "identity_channel_eigenvalues": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+  ],
+  "transposition_min_eigenvalue (non-CP reference, expected -1/2)": -0.5,
+  "completely_depolarizing_eigenvalues (expected 1/4)": [
+    0.25,
+    0.25,
+    0.25,
+    0.25
+  ],
+  "markov_alpha1": {
+    "a_D": [
+      0.5,
+      2.0,
+      3.0
+    ],
+    "min_t_lambda_min": [
+      -2.1789524179510208e-17,
+      -3.7584680335053133e-17,
+      -3.6003391653256986e-17
+    ],
+    "lambda_min_at_t_obs": [
+      0.0010400714001397235,
+      0.04120972330272474,
+      0.06083286199618823
+    ],
+    "max_abs_trace_minus_1": 0.0,
+    "ode_tolerances": "DOP853, rtol 1e-11, atol 1e-13"
+  },
+  "affinity_defect_cov": 7.424616477180734e-15,
+  "affinity_defect_N1, real gauge": 1.1449174941446927e-14,
+  "affinity_defect_N1, half dynamical phase": 1.201816424156732e-14,
+  "affinity_defect_N1, full dynamical phase": 1.1199374760906267e-14,
+  "affinity_defect_N2": 1.211530875622202e-14
+}
